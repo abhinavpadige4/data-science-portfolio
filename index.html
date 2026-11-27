@@ -1,143 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of a data science student specializing in machine learning, data analysis, and data visualization.">
-    <meta name="author" content="Alex Morgan">
-    <title>Alex Morgan | Data Science Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script defer src="script.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of a data science student showcasing projects, skills, and contact information." />
+  <title>Data Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <!-- Navigation -->
-    <header class="navbar" id="navbar">
-        <nav class="container nav-inner">
-            <a href="#hero" class="logo">Alex<span class="logo-accent">.</span></a>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#hero" class="nav-link">Home</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#hero" class="brand">DS<span class="brand-accent">.</span>Portfolio</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- Hero -->
+  <main>
+    <!-- Hero Section -->
     <section id="hero" class="hero">
-        <div class="container hero-inner">
-            <p class="hero-eyebrow">Hello, I'm</p>
-            <h1 class="hero-title">Alex Morgan</h1>
-            <h2 class="hero-subtitle">Data Science Student &amp; Aspiring ML Engineer</h2>
-            <p class="hero-text">
-                I turn raw data into actionable insights using Python, machine learning, and
-                compelling visualizations. Passionate about building models that solve real-world problems.
-            </p>
-            <div class="hero-actions">
-                <a href="#projects" class="btn btn-primary">View Projects</a>
-                <a href="#contact" class="btn btn-outline">Get In Touch</a>
-            </div>
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-number" data-target="15">0</span>
-                    <span class="stat-label">Projects</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number" data-target="8">0</span>
-                    <span class="stat-label">ML Models</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number" data-target="3">0</span>
-                    <span class="stat-label">Years Coding</span>
-                </div>
-            </div>
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">Hello, I'm</p>
+        <h1 class="hero-title">Aarav Sharma</h1>
+        <p class="hero-subtitle">Data Science Student &amp; Aspiring ML Engineer</p>
+        <p class="hero-description">
+          I turn raw data into actionable insights using Python, SQL, and machine learning.
+          Passionate about building models that solve real-world problems.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
         </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value" data-count="12">0</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" data-count="8">0</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" data-count="3">0</span>
+            <span class="stat-label">Years Learning</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="section projects">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Portfolio</p>
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-subtitle">A selection of data science and machine learning projects I've built.</p>
-            </div>
-            <div class="projects-grid" id="projects-grid">
-                <!-- Project cards rendered by script.js -->
-            </div>
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">A selection of my data science and machine learning work.</p>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project cards rendered by script.js -->
         </div>
+      </div>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="section skills">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Expertise</p>
-                <h2 class="section-title">Skills &amp; Tools</h2>
-                <p class="section-subtitle">Technologies I use to analyze data and build models.</p>
-            </div>
-            <div class="skills-grid" id="skills-grid">
-                <!-- Skill categories rendered by script.js -->
-            </div>
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">Tools and technologies I work with.</p>
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Skill cards rendered by script.js -->
         </div>
+      </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="section contact">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Contact</p>
-                <h2 class="section-title">Let's Work Together</h2>
-                <p class="section-subtitle">Have a project in mind or want to collaborate? Send me a message.</p>
-            </div>
-            <div class="contact-wrapper">
-                <div class="contact-info">
-                    <h3>Get in touch</h3>
-                    <p>I'm always open to discussing new projects, internships, and opportunities in data science.</p>
-                    <ul class="contact-list">
-                        <li><span class="contact-icon">&#9993;</span> alex.morgan@example.com</li>
-                        <li><span class="contact-icon">&#9742;</span> +1 (555) 123-4567</li>
-                        <li><span class="contact-icon">&#128205;</span> San Francisco, CA</li>
-                    </ul>
-                </div>
-                <form id="contact-form" class="contact-form" novalidate>
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" placeholder="Your name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
-                    <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
-                </form>
-            </div>
-        </div>
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">Have a question or opportunity? Send me a message.</p>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+            <span class="form-error" data-error-for="name"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <span class="form-error" data-error-for="email"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+            <span class="form-error" data-error-for="message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-inner">
-            <p>&copy; <span id="year"></span> Alex Morgan. Built with HTML, CSS &amp; JavaScript.</p>
-            <div class="footer-links">
-                <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://kaggle.com" target="_blank" rel="noopener">Kaggle</a>
-            </div>
-        </div>
-    </footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Aarav Sharma. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.kaggle.com/" target="_blank" rel="noopener">Kaggle</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
