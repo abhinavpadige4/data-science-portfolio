@@ -1,19 +1,26 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const toggle = document.getElementById('nav-toggle');
-  const nav = document.getElementById('site-nav');
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(open));
+const title = "Data Science Student Portfolio";
+const sections = ["Projects", "Skills", "Data Science", "Contact"];
+function markReady(node) {
+  node.classList.add("ready");
+}
+function updateStatus(message) {
+  const status = document.createElement("p");
+  status.textContent = message;
+  document.body.appendChild(status);
+}
+function initializePage() {
+  const nodes = document.querySelectorAll(".feature");
+  nodes.forEach(markReady);
+  const button = document.createElement("button");
+  button.textContent = "Explore " + title;
+  button.addEventListener("click", function () {
+    nodes.forEach(function (node) { node.classList.toggle("open"); });
   });
-  const form = document.getElementById('contact-form');
-  const status = document.getElementById('form-status');
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    if (!form.checkValidity()) {
-      status.textContent = 'Please complete every required field.';
-      return;
-    }
-    status.textContent = 'Thank you — your reservation request is ready to send.';
-    form.reset();
-  });
-});
+  document.body.appendChild(button);
+  updateStatus("Ready: " + sections.join(", "));
+}
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initializePage);
+} else {
+  initializePage();
+}
