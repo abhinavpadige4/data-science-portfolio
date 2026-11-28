@@ -1,5 +1,5 @@
-const title = "OBJECTIVE: Build a portfolio website for a data science student with Hero, Projects, Skills and Contact sections. Deploy";
-const sections = ["Menu", "Contact"];
+const title = "Data Science Student Portfolio";
+const sections = ["Projects", "Skills", "Data Science", "Contact"];
 function markReady(node) {
   node.classList.add("ready");
 }
